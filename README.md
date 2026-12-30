@@ -221,6 +221,7 @@ for the matching rules and how to build a pack.
 It's possible to scan QR codes from a camera, from the clipboard and from the
 screen, if you have the [ZBar](https://zbar.sourceforge.net/) package installed.
 In some distros (like Debian and Ubuntu) the package is named `zbar-tools`.
+If no QR reader is set yet, reading a QR code offers to use ZBar's `zbarimg`.
 
 To scan from the screen, click **Scan QR code from the screen** when adding a
 secret, then drag over the QR code, or press `Enter` to scan the whole screen

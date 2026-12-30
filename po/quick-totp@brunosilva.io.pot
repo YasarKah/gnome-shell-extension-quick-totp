@@ -27,332 +27,352 @@ msgstr ""
 msgid "Failed to parse option:"
 msgstr ""
 
-#: prefs.js:125 src/shell/indicator.js:288
+#: prefs.js:93
+msgid ""
+"No QR reader is set. Install ZBar (\"zbar-tools\" on Debian and Ubuntu), or "
+"set a command in the Options section."
+msgstr ""
+
+#: prefs.js:98
+msgid "Use ZBar to read QR codes?"
+msgstr ""
+
+#: prefs.js:100
+msgid ""
+"No QR reader is set. Quick TOTP can use the installed \"zbarimg\" command; "
+"you can change it later in the Options section."
+msgstr ""
+
+#: prefs.js:105 prefs.js:540 prefs.js:971 prefs.js:1280 prefs.js:1513
+msgid "_Cancel"
+msgstr ""
+
+#: prefs.js:105
+msgid "_Use ZBar"
+msgstr ""
+
+#: prefs.js:159 src/shell/indicator.js:288
 msgid "Error"
 msgstr ""
 
-#: prefs.js:226
+#: prefs.js:260
 msgid "Scan QR code."
 msgstr ""
 
-#: prefs.js:263
+#: prefs.js:297
 msgid "Paste either the \"otpauth://\" URI, or the QR code image."
 msgstr ""
 
-#: prefs.js:306 src/prefs/screen-capture.js:124
+#: prefs.js:344 src/prefs/screen-capture.js:124
 msgid "Scan QR code from the screen"
 msgstr ""
 
-#: prefs.js:333
+#: prefs.js:372
 msgid "No QR code found in the selected area."
 msgstr ""
 
-#: prefs.js:336
+#: prefs.js:375
 msgid "More than one QR code found. Select only one."
 msgstr ""
 
-#: prefs.js:412
+#: prefs.js:451
 msgid "Type"
 msgstr ""
 
-#: prefs.js:413
+#: prefs.js:452
 msgid "Select between time-based or counter-based OTP."
 msgstr ""
 
-#: prefs.js:420
+#: prefs.js:459
 msgid "Issuer"
 msgstr ""
 
-#: prefs.js:423
+#: prefs.js:462
 msgid ""
 "The name of the organization (Google, Facebook, etc) that issued the OTP."
 msgstr ""
 
-#: prefs.js:430
+#: prefs.js:469
 msgid "Name"
 msgstr ""
 
-#: prefs.js:437
+#: prefs.js:476
 msgid "Secret"
 msgstr ""
 
-#: prefs.js:439
+#: prefs.js:478
 msgid "The shared secret key."
 msgstr ""
 
-#: prefs.js:444
+#: prefs.js:483
 msgid "How the secret key is encoded."
 msgstr ""
 
-#: prefs.js:451
+#: prefs.js:490
 msgid "Digits"
 msgstr ""
 
-#: prefs.js:455
+#: prefs.js:494
 msgid "How many digits in the code."
 msgstr ""
 
-#: prefs.js:461
+#: prefs.js:500
 msgid "Period"
 msgstr ""
 
-#: prefs.js:463
+#: prefs.js:502
 msgid "Time between code updates, in seconds."
 msgstr ""
 
-#: prefs.js:473
+#: prefs.js:512
 msgid "Counter"
 msgstr ""
 
-#: prefs.js:475
+#: prefs.js:514
 msgid ""
 "This counter must be synchronized with the server, and it increments every "
 "time a code is generated."
 msgstr ""
 
-#: prefs.js:492
+#: prefs.js:531
 msgid "Algorithm"
 msgstr ""
 
-#: prefs.js:496
+#: prefs.js:535
 msgid "The hash algorithm used to generate codes."
 msgstr ""
 
-#: prefs.js:501 prefs.js:932 prefs.js:1241 prefs.js:1474
-msgid "_Cancel"
-msgstr ""
-
-#: prefs.js:503
+#: prefs.js:542
 msgid "_OK"
 msgstr ""
 
-#: prefs.js:615
+#: prefs.js:654
 msgid "Copy code to clipboard."
 msgstr ""
 
-#: prefs.js:634 prefs.js:677
+#: prefs.js:673 prefs.js:716
 msgid "Unlock"
 msgstr ""
 
-#: prefs.js:695 src/shell/indicator.js:40
+#: prefs.js:734 src/shell/indicator.js:40
 msgid "OTP code copied to clipboard."
 msgstr ""
 
-#: prefs.js:714
+#: prefs.js:753
 msgid "QR code"
 msgstr ""
 
-#: prefs.js:735 src/prefs/widgets/my-alert-dialog.js:51
+#: prefs.js:774 src/prefs/widgets/my-alert-dialog.js:51
 msgid "_Close"
 msgstr ""
 
-#: prefs.js:758
+#: prefs.js:797
 msgid ""
 "Move this secret up; hold down the SHIFT key to move to the top of the list."
 msgstr ""
 
-#: prefs.js:761
+#: prefs.js:800
 msgid ""
 "Move this secret down; hold down the SHIFT key to move to the bottom of the "
 "list."
 msgstr ""
 
-#: prefs.js:837
+#: prefs.js:876
 msgid "_Edit..."
 msgstr ""
 
-#: prefs.js:839
+#: prefs.js:878
 msgid "Choose _Icon..."
 msgstr ""
 
-#: prefs.js:841
+#: prefs.js:880
 msgid "_Copy to clipboard"
 msgstr ""
 
-#: prefs.js:843
+#: prefs.js:882
 msgid "Export to _QR code..."
 msgstr ""
 
-#: prefs.js:845
+#: prefs.js:884
 msgid "_Remove"
 msgstr ""
 
-#: prefs.js:880
+#: prefs.js:919
 msgid "Importing \"otpauth://\" URIs"
 msgstr ""
 
-#: prefs.js:910
+#: prefs.js:949
 msgid "Paste all \"otpauth://\" URIs you want to import, one per line."
 msgstr ""
 
-#: prefs.js:935
+#: prefs.js:974
 msgid "_Import"
 msgstr ""
 
-#: prefs.js:988 src/shell/indicator.js:412
+#: prefs.js:1027 src/shell/indicator.js:412
 msgid "Unlock OTP secrets..."
 msgstr ""
 
-#: prefs.js:991 src/shell/indicator.js:405
+#: prefs.js:1030 src/shell/indicator.js:405
 msgid "Lock OTP secrets"
 msgstr ""
 
-#: prefs.js:1025
+#: prefs.js:1064
 msgid "Secrets"
 msgstr ""
 
-#: prefs.js:1026
+#: prefs.js:1065
 msgid "A list of all OTP secrets from the keyring."
 msgstr ""
 
-#: prefs.js:1098
+#: prefs.js:1137
 msgid "Add secret..."
 msgstr ""
 
-#: prefs.js:1107
+#: prefs.js:1146
 msgid "Refresh secrets."
 msgstr ""
 
-#: prefs.js:1167
+#: prefs.js:1206
 msgid "Creating new OTP secret"
 msgstr ""
 
-#: prefs.js:1178
+#: prefs.js:1217
 msgid "Created new secret."
 msgstr ""
 
-#: prefs.js:1208
+#: prefs.js:1247
 msgid "Imported secrets:"
 msgstr ""
 
-#: prefs.js:1224
+#: prefs.js:1263
 msgid "There are no secrets to remove."
 msgstr ""
 
-#: prefs.js:1233
+#: prefs.js:1272
 msgid "Remove all OTP secrets?"
 msgstr ""
 
-#: prefs.js:1235
+#: prefs.js:1274
 msgid "This permanently deletes all"
 msgstr ""
 
-#: prefs.js:1237
+#: prefs.js:1276
 msgid "OTP secrets from the keyring. This cannot be undone."
 msgstr ""
 
-#: prefs.js:1241
+#: prefs.js:1280
 msgid "_Delete All"
 msgstr ""
 
-#: prefs.js:1261
+#: prefs.js:1300
 msgid "Removed secrets:"
 msgstr ""
 
-#: prefs.js:1380
+#: prefs.js:1419
 msgid "Editing OTP secret"
 msgstr ""
 
-#: prefs.js:1420
+#: prefs.js:1459
 msgid "Copied secret URI to clipboard."
 msgstr ""
 
-#: prefs.js:1474
+#: prefs.js:1513
 msgid "_Delete"
 msgstr ""
 
-#: prefs.js:1477
+#: prefs.js:1516
 msgid "Deleting OTP secret"
 msgstr ""
 
-#: prefs.js:1478
+#: prefs.js:1517
 msgid "Deleting secret:"
 msgstr ""
 
-#: prefs.js:1490
+#: prefs.js:1529
 msgid "Failed to remove secret. Is it locked?"
 msgstr ""
 
-#: prefs.js:1494
+#: prefs.js:1533
 msgid "Deleted secret:"
 msgstr ""
 
-#: prefs.js:1533
+#: prefs.js:1572
 msgid "Clear the command."
 msgstr ""
 
-#: prefs.js:1560
+#: prefs.js:1599
 msgid "Options"
 msgstr ""
 
-#: prefs.js:1564
+#: prefs.js:1603
 msgid "Unlock when the menu opens"
 msgstr ""
 
-#: prefs.js:1566
+#: prefs.js:1605
 msgid ""
 "Ask for the keyring password as soon as the panel menu opens, instead of "
 "waiting for \"Unlock OTP secrets...\"."
 msgstr ""
 
-#: prefs.js:1583
+#: prefs.js:1622
 msgid "QR generator"
 msgstr ""
 
-#: prefs.js:1586
+#: prefs.js:1625
 msgid ""
 "This command must read text from standard input, and write an image to the "
 "standard output."
 msgstr ""
 
-#: prefs.js:1589 prefs.js:1603 prefs.js:1617
+#: prefs.js:1628 prefs.js:1642 prefs.js:1656
 msgid "Example:"
 msgstr ""
 
-#: prefs.js:1597
+#: prefs.js:1636
 msgid "QR reader"
 msgstr ""
 
-#: prefs.js:1600
+#: prefs.js:1639
 msgid ""
 "This command must read an image from the standard input, and print the "
 "decoded URI to the standard output."
 msgstr ""
 
-#: prefs.js:1611
+#: prefs.js:1650
 msgid "QR scanner"
 msgstr ""
 
-#: prefs.js:1614
+#: prefs.js:1653
 msgid ""
 "This command must capture an image from a camera, and print the decoded URI "
 "to the standard output."
 msgstr ""
 
-#: prefs.js:1623
+#: prefs.js:1662
 msgid "Clipboard clear delay"
 msgstr ""
 
-#: prefs.js:1625
+#: prefs.js:1664
 msgid "Sensitive data is cleared from the clipboard after this many seconds."
 msgstr ""
 
-#: prefs.js:1628
+#: prefs.js:1667
 msgid ""
 "When exporting sensitive data (\"otpauth://\" URIs) they will be cleared "
 "from the clipboard after this time has passed. Authentication codes are not "
 "cleared."
 msgstr ""
 
-#: prefs.js:1652
+#: prefs.js:1691
 msgid "Remove all secrets"
 msgstr ""
 
-#: prefs.js:1654
+#: prefs.js:1693
 msgid "Permanently delete every OTP secret from the keyring."
 msgstr ""
 
-#: prefs.js:1658
+#: prefs.js:1697
 msgid "Remove All"
 msgstr ""
 

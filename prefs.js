@@ -77,6 +77,40 @@ function parseCommand(settings, key) {
     return args;
 }
 
+const ZBARIMG_CMD = 'zbarimg --raw --quiet --nodbus -';
+
+/*
+ * The QR reader has no default command, so that nothing runs without the
+ * user's consent. When none is set but ZBar is installed, offer to use it
+ * instead of sending the user to the Options section.
+ * Returns the command arguments, or null if the user declined.
+ */
+async function getQRReaderCommand(settings, root) {
+    if (!settings.get_string('qrimage-cmd')) {
+        if (!GLib.find_program_in_path('zbarimg'))
+            throw new Error(
+                _(
+                    'No QR reader is set. Install ZBar ("zbar-tools" on Debian and Ubuntu), or set a command in the Options section.',
+                ),
+            );
+
+        const dialog = new AlertDialog({
+            message: _('Use ZBar to read QR codes?'),
+            detail: _(
+                'No QR reader is set. Quick TOTP can use the installed "zbarimg" command; you can change it later in the Options section.',
+            ),
+            modal: true,
+            default_button: 1,
+            cancel_button: 0,
+            buttons: [_('_Cancel'), _('_Use ZBar')],
+        });
+        if ((await dialog.choose(root, null)) !== 1) return null;
+
+        settings.set_string('qrimage-cmd', ZBARIMG_CMD);
+    }
+    return parseCommand(settings, 'qrimage-cmd');
+}
+
 // Feed PNG bytes to the QR reader command and return its output.
 async function readQRImage(args, img_bytes) {
     const proc = Gio.Subprocess.new(
@@ -280,7 +314,11 @@ class PasteButton extends Gtk.Button {
                 const texture = await clipboard.read_texture_async(null);
                 if (!texture) return;
 
-                const args = parseCommand(this.#settings, 'qrimage-cmd');
+                const args = await getQRReaderCommand(
+                    this.#settings,
+                    this.root,
+                );
+                if (!args) return;
                 text = await readQRImage(args, texture.save_to_png_bytes());
             }
 
@@ -318,7 +356,8 @@ class ScanScreenButton extends Gtk.Button {
         this.sensitive = false;
         try {
             // Fail early, before the screen is captured.
-            const args = parseCommand(this.#settings, 'qrimage-cmd');
+            const args = await getQRReaderCommand(this.#settings, this.root);
+            if (!args) return;
 
             const dialog = this.root;
             const windows = [dialog.transient_for, dialog].filter(Boolean);
