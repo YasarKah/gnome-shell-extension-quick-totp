@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **Scan QR code from the screen** button in the secret dialog, next to the
+  paste and camera buttons. It takes a screenshot through the XDG Desktop
+  Portal, lets you drag over the QR code, and reads it with the configured QR
+  reader. The screenshot never reaches the clipboard, and the file the portal
+  writes is deleted right away.
+
 ## [1.2.0] - 2026-12-01
 
 ### Added
